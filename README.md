@@ -1,0 +1,1 @@
+# etik-bilinc-mimarisi
